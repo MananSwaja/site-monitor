@@ -9,6 +9,7 @@ window.SITE_MONITOR_CONFIG = {
   // Firmware update (see README). serviceAccountEmail: the client_email of the service account the Pis use.
   serviceAccountEmail: 'peace-garden@peace-garden-status.iam.gserviceaccount.com',
   apiKey: '',                                                // only for "Choose from Drive"
-  updaters: [],                                              // e.g. ['you@gmail.com', 'colleague@gmail.com']
+  updaters: 'https://drive.google.com/drive/u/0/folders/1LaNtulNh8ZYBS5lLeYZ8N-X2xcNemHaY',
+  driveLogsFolderId: '',                                     // ID of the Shared drive folder with the daily logs (Logs page)// e.g. ['you@gmail.com', 'colleague@gmail.com']
   maxPackageKB: 5000,                                        // largest update package accepted
 };
