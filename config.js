@@ -7,7 +7,7 @@ window.SITE_MONITOR_CONFIG = {
   staleHours: 26,                                            // warn when a site has not finished a check for this long
   recentChanges: 150,                                        // rows shown in "Recent changes"
   // Firmware update (see README). serviceAccountEmail: the client_email of the service account the Pis use.
-  serviceAccountEmail: 'peace-garden@peace-garden-status.iam.gserviceaccount.com',
+  serviceAccountEmail: 'site-monitor@site-monitor-web.iam.gserviceaccount.com',
   apiKey: '',                                                // only for "Choose from Drive"
   updaters: 'https://drive.google.com/drive/u/0/folders/1LaNtulNh8ZYBS5lLeYZ8N-X2xcNemHaY',
   driveLogsFolderId: 'https://drive.google.com/drive/u/0/folders/1LaNtulNh8ZYBS5lLeYZ8N-X2xcNemHaY',                                     // ID of the Shared drive folder with the daily logs (Logs page)// e.g. ['you@gmail.com', 'colleague@gmail.com']
